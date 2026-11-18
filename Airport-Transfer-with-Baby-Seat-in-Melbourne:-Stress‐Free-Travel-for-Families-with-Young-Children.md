@@ -1,4 +1,4 @@
-Travelling with a baby or toddler changes everything about a trip, and the journey to and from the airport is often the most stressful part. There are bags, a pram, perhaps a tired child, and the question that worries many parents most: will there be a properly fitted car seat waiting? Booking an [Airport Transfer with Baby Seat in Melbourne](https://www.scchauffeurmelbourne.com.au/chauffeur-with-baby-seat-melbourne/) removes that uncertainty before you even leave home.
+Travelling with a baby or toddler changes everything about a trip, and the journey to and from the airport is often the most stressful part. There are bags, a pram, perhaps a tired child, and the question that worries many parents most: will there be a properly fitted car seat waiting? Booking an [_**Airport Transfer with Baby Seat in Melbourne**_](https://www.scchauffeurmelbourne.com.au/chauffeur-with-baby-seat-melbourne/) removes that uncertainty before you even leave home.
 
 ![alt](https://www.scchauffeurmelbourne.com.au/wp-content/uploads/2026/03/baby-seat-2.jpg)
 
@@ -130,7 +130,7 @@ An airport transfer with a baby seat in Melbourne takes one of the biggest worri
 
 Travelling soon with little ones? Tell the team your flight details, your children's ages and the seats you need, and they will arrange everything before you land.
 
-**• Call:** [_**0422 671 455**_](tel:+61422671455)
+**• Call:** 0422 671 455
 
 **• Email:** [_**book@silvercorporatecabs.com.au**_](mailto:book@silvercorporatecabs.com.au)
 
